@@ -1,0 +1,11 @@
+
+#include "mul.h"
+#include <stdio.h>
+
+void calc_mul(double a, double b, Reply *rep)
+{
+    rep->result = a * b;
+    rep->error  = 0;
+    snprintf(rep->message, MAX_MSG,
+             "%.10g * %.10g = %.10g", a, b, rep->result);
+}
