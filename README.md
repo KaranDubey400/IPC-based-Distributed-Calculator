@@ -243,8 +243,7 @@ make clean       # Remove build files
 ---
 
 ## Author
+Karn..
 
-IPC Multi-Process Calculator — Systems Programming Project
-POSIX Threads • Shared Memory • Named Pipes • TCP Sockets
 
 ---
